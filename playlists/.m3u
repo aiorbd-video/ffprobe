@@ -1,7 +1,3 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/aiorbd-video/epg/main/guide.xml"
-#EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/okko-football.png" tvg-id="okko-football",Okko Футбол [1080p]
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/6554/index.m3u8
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/setanta-sports.png" tvg-id="setanta-sports",Setanta Sports 1 [1080p]
 http://myott.tv/stream/E9LYLBWT7X/234.m3u8
-#EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/footbolny.png" tvg-id="footbolny",Мяч [1080p]
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/10058/index.m3u8

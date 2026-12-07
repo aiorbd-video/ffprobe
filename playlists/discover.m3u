@@ -3,6 +3,8 @@
 http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FHpG1hL0/images-(26).jpg" group-title="Discover",Discovery [1080p]
 http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Discover",History Tv [720p]
+http://170.83.16.50/HISTORY/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/G3T7jmkr/images-(19).png" group-title="Discover",National Geographic [1080p]
 http://88.212.7.14/live/ngc_hun/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ICEeVuk.png" group-title="Discover",Tlc [1080p]
